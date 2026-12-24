@@ -26,7 +26,7 @@ services:
     networks:
       - "aspire"
   rabbitmq:
-    image: "docker.io/library/rabbitmq:4.4-alpine@sha256:b88d9adc356e6b754d0e22610752aec36b9f79f472ed3bdc6b99fc7e898dca1b"
+    image: "docker.io/library/rabbitmq:4.4-alpine@sha256:7238c0fb55d0f18f338b675113e8d09222a2bf9749cd3bccc74e88a8fae99151"
     command:
       - "/homeport-init/init-homeport.sh"
       - "rabbitmq-server"
